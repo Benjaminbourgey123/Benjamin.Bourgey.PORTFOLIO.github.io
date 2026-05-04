@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Benjamin Bourgey — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav>
+    <a href="#" class="nav-logo">B.<span>B</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#entreprise">Entreprise</a></li>
+      <li><a href="#parcours">Parcours</a></li>
+      <li><a href="#skills">Compétences</a></li>
+      <li><a href="#projects">Projets</a></li>
+      <li><a href="#veille">Veille</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-ghost nav-cta">Me contacter</a>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero">
+    <div class="hero-bg-blob"></div>
+    <div class="hero-bg-blob2"></div>
+    <div class="hero-content">
+      <!-- Titre principal -->
+      <h1>
+        Bonjour, je suis<br>
+        <span class="line2">Benjamin Bourgey</span>
+      </h1>
+
+      <!-- Description courte -->
+      <p class="hero-desc">
+        Étudiant en BTS SIO option SISR, passionné par les réseaux, les systèmes et l'infrastructure informatique. Je construis des solutions fiables et bien pensées.
+      </p>
+
+      <!-- Boutons d'action -->
+      <div class="hero-ctas">
+        <a href="#projects" class="btn btn-primary">Voir mes projets →</a>
+        <a href="#contact" class="btn btn-ghost">Me contacter</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span class="scroll-line"></span>
+      Défiler
+    </div>
+  </section>
+
+  <div class="sep"></div>
+
+  <!-- ===================== À PROPOS ===================== -->
+  <section id="about">
+    <div class="about-grid reveal">
+      <div class="about-text">
+        <div class="section-label">À propos</div>
+        <h2>Qui suis-je ?</h2>
+        <!-- Paragraphes de présentation -->
+        <p>Je suis <strong>Benjamin Bourgey</strong>, étudiant en <strong>BTS SIO option SISR</strong> (Solutions d'Infrastructure, Systèmes et Réseaux).</p>
+        <p>Passionné par les réseaux et l'administration système, j'aime comprendre et concevoir des infrastructures robustes et sécurisées.</p>
+        <p>En dehors des cours, j'explore continuellement de nouvelles technologies pour approfondir mes compétences techniques.</p>
+        <div class="about-cta">
+          <a href="#" class="btn btn-primary">Télécharger mon CV</a>
+        </div>
+      </div>
+
+      <!-- Statistiques / chiffres clés -->
+      <div class="about-stats">
+        <div class="stat-card">
+          <div class="stat-num">2+</div>
+          <div class="stat-label">Ans de BTS</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">6</div>
+          <div class="stat-label">Stages réalisés</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Ans de Bac Pro</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Projets IT réalisés</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="sep"></div>
+
+  <!-- ===================== ENTREPRISE ===================== -->
+  <section id="entreprise">
+    <div class="reveal">
+      <div class="section-label">Entreprise</div>
+      <h2>Mon entreprise d'accueil</h2>
+
+      <div class="entreprise-card">
+
+        <!-- En-tête logo + nom -->
+        <div class="entreprise-header">
+          <div class="entreprise-logo-bloc">
+            <div class="entreprise-logo-placeholder">
+              <span class="logo-letters">LR</span>
+            </div>
+          </div>
+          <div class="entreprise-identity">
+            <h3 class="entreprise-name">Ligne Roset</h3>
+            <div class="entreprise-meta">
+              <span class="entreprise-tag-pill">🪑 Mobilier haut de gamme</span>
+              <span class="entreprise-tag-pill">🌍 Présence internationale</span>
+              <span class="entreprise-tag-pill">🏭 Industrie &amp; Design</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="entreprise-divider"></div>
+
+        <!-- Corps : présentation + service -->
+        <div class="entreprise-body">
+
+          <!-- Présentation de l'entreprise -->
+          <div class="entreprise-bloc">
+            <div class="entreprise-bloc-title">
+              <span class="entreprise-bloc-icon">🏢</span>
+              Présentation
+            </div>
+            <p class="entreprise-text">
+              <strong>Ligne Roset</strong> est une entreprise française fondée en 1860, spécialisée dans la création et la fabrication de mobilier contemporain haut de gamme. Reconnue mondialement pour ses canapés, sièges et objets de décoration, la marque est présente dans plus de <strong>70 pays</strong> à travers un réseau de boutiques exclusives.
+            </p>
+            <p class="entreprise-text">
+              Basée dans l'Ain (Briord), Ligne Roset allie savoir-faire artisanal et innovation industrielle, avec une forte culture du design collaborant avec des créateurs internationaux de renom.
+            </p>
+          </div>
+
+          <!-- Mon service -->
+          <div class="entreprise-bloc">
+            <div class="entreprise-bloc-title">
+              <span class="entreprise-bloc-icon">💻</span>
+              Mon service — Informatique
+            </div>
+            <p class="entreprise-text">
+              Au sein du <strong>service informatique</strong> de Ligne Roset, je participe à la gestion et à la maintenance du parc informatique de l'entreprise. Le service assure le bon fonctionnement de l'infrastructure réseau, des postes de travail et des serveurs internes.
+            </p>
+            <div class="entreprise-missions">
+              <div class="mission-item">
+                <span class="mission-dot"></span>
+                Administration du parc informatique et gestion des équipements
+              </div>
+              <div class="mission-item">
+                <span class="mission-dot"></span>
+                Support aux utilisateurs et gestion des incidents (tickets)
+              </div>
+              <div class="mission-item">
+                <span class="mission-dot"></span>
+                Déploiement de logiciels via serveur WAPT
+              </div>
+              <div class="mission-item">
+                <span class="mission-dot"></span>
+                Configuration et maintenance des switches réseau
+              </div>
+              <div class="mission-item">
+                <span class="mission-dot"></span>
+                Participation à la gestion de l'infrastructure réseau et des VLANs
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bas de carte : chiffres clés -->
+        <div class="entreprise-footer-stats">
+          <div class="ent-stat">
+            <span class="ent-stat-num">1860</span>
+            <span class="ent-stat-label">Fondée en</span>
+          </div>
+          <div class="ent-stat-sep"></div>
+          <div class="ent-stat">
+            <span class="ent-stat-num">70+</span>
+            <span class="ent-stat-label">Pays</span>
+          </div>
+          <div class="ent-stat-sep"></div>
+          <div class="ent-stat">
+            <span class="ent-stat-num">Ain</span>
+            <span class="ent-stat-label">Siège social</span>
+          </div>
+          <div class="ent-stat-sep"></div>
+          <div class="ent-stat">
+            <span class="ent-stat-num">IT</span>
+            <span class="ent-stat-label">Mon service</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="sep"></div>
+
+  <!-- ===================== PARCOURS ===================== -->
+  <section id="parcours">
+    <div class="reveal">
+      <div class="section-label">Parcours</div>
+      <h2>Ma formation</h2>
+
+      <div class="timeline">
+
+        <!-- BTS SIO — Ecoris (en cours) -->
+        <div class="timeline-item current">
+          <div class="timeline-dot"></div>
+          <div class="timeline-line"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div class="tl-badge current-badge">En cours</div>
+              <div class="tl-date">Février 2026 → Aujourd'hui</div>
+            </div>
+            <div class="tl-school">Ecoris</div>
+            <div class="tl-title">BTS SIO — option SISR</div>
+            <div class="tl-desc">Poursuite du BTS SIO SISR après changement d'établissement. Solutions d'Infrastructure, Systèmes et Réseaux.</div>
+            <div class="tl-tags">
+              <span class="tag">Réseaux</span>
+              <span class="tag">Systèmes</span>
+              <span class="tag">Sécurité</span>
+              <span class="tag">Infrastructure</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- BTS SIO — CIFEP -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-line"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div class="tl-badge past-badge">Terminé</div>
+              <div class="tl-date">Septembre 2024 → Février 2026</div>
+            </div>
+            <div class="tl-school">CIFEP</div>
+            <div class="tl-title">BTS SIO — option SISR</div>
+            <div class="tl-desc">Début de la formation BTS SIO SISR. Acquisition des bases en administration réseau, systèmes et sécurité informatique.</div>
+            <div class="tl-tags">
+              <span class="tag">Réseaux</span>
+              <span class="tag">Systèmes</span>
+              <span class="tag">Linux</span>
+              <span class="tag">Windows Server</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bac Pro MELEC -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div class="tl-badge past-badge">Obtenu 2024</div>
+              <div class="tl-date">2021 → 2024 · 3 ans</div>
+            </div>
+            <div class="tl-school">Lycée du Pont de Beauvoisin</div>
+            <div class="tl-title">Bac Pro MELEC</div>
+            <div class="tl-desc">3 ans de formation aux Métiers de l'Électricité et de ses Environnements Connectés. Installations électriques, automatismes et systèmes connectés. 2 stages en entreprise réalisés durant la formation.</div>
+            <div class="tl-tags">
+              <span class="tag">Électricité</span>
+              <span class="tag">Automatismes</span>
+              <span class="tag">Systèmes connectés</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="sep"></div>
+
+  <!-- ===================== COMPÉTENCES ===================== -->
+  <section id="skills">
+    <div class="reveal">
+      <div class="section-label">Compétences</div>
+      <h2>Tableau de synthèse — Épreuve E5</h2>
+
+      <div class="viewer-shell">
+
+        <!-- Barre de titre du viewer -->
+        <div class="viewer-titlebar">
+          <div class="viewer-titlebar-left">
+            <div class="viewer-menu-icon">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="viewer-filename">E5 - TS SISR.xlsx</span>
+          </div>
+          <div class="viewer-titlebar-center">
+            <div class="viewer-pagination">
+              <span class="viewer-page-num">1 / 1</span>
+            </div>
+            <div class="viewer-zoom-controls">
+              <button class="viewer-zoom-btn" id="zoomOut">−</button>
+              <span class="viewer-zoom-val" id="zoomVal">85%</span>
+              <button class="viewer-zoom-btn" id="zoomIn">+</button>
+            </div>
+          </div>
+          <div class="viewer-titlebar-right">
+            <button class="viewer-icon-btn" title="Télécharger">⬇</button>
+            <button class="viewer-icon-btn" title="Imprimer">🖨</button>
+          </div>
+        </div>
+
+        <!-- Corps du viewer : miniature + tableau -->
+        <div class="viewer-body">
+
+          <!-- Panneau miniatures -->
+          <div class="viewer-thumbs">
+            <div class="viewer-thumb active">
+              <div class="viewer-thumb-inner">
+                <div class="thumb-preview">
+                  <div class="tp-header"></div>
+                  <div class="tp-row tp-row--dark"></div>
+                  <div class="tp-row"></div>
+                  <div class="tp-row tp-row--sm"></div>
+                  <div class="tp-row tp-row--sm"></div>
+                  <div class="tp-cols">
+                    <div class="tp-col tp-col--wide"></div>
+                    <div class="tp-col tp-col--sm"></div>
+                    <div class="tp-col tp-col--fill tp-col--yellow"></div>
+                    <div class="tp-col tp-col--fill tp-col--yellow"></div>
+                    <div class="tp-col tp-col--fill"></div>
+                    <div class="tp-col tp-col--fill"></div>
+                    <div class="tp-col tp-col--fill tp-col--yellow"></div>
+                    <div class="tp-col tp-col--fill"></div>
+                  </div>
+                  <div class="tp-data-rows">
+                    <div class="tp-dr"></div><div class="tp-dr"></div>
+                    <div class="tp-dr tp-dr--sep"></div>
+                    <div class="tp-dr"></div><div class="tp-dr"></div>
+                    <div class="tp-dr tp-dr--sep"></div>
+                    <div class="tp-dr"></div><div class="tp-dr"></div>
+                  </div>
+                </div>
+              </div>
+              <span class="viewer-thumb-label">1</span>
+            </div>
+          </div>
+
+          <!-- Contenu principal : le tableau -->
+          <div class="viewer-content" id="viewerContent">
+            <div class="viewer-page" id="viewerPage">
+              <table class="e5-table">
+
+                <!-- L1 : Titre + Session -->
+                <tr class="e5-header-row">
+                  <td colspan="6" class="e5-main-title">BTS SERVICES INFORMATIQUES AUX ORGANISATIONS</td>
+                  <td colspan="2" class="e5-session">SESSION 2025</td>
+                </tr>
+
+                <!-- L2 : Sous-titre -->
+                <tr>
+                  <td colspan="8" class="e5-subtitle">Tableau de synthèse des réalisations professionnelles</td>
+                </tr>
+
+                <!-- L3 : Nom + N° candidat -->
+                <tr class="e5-info-row">
+                  <td colspan="5" class="e5-info-cell"><span class="e5-label">NOM et prénom :</span> <span class="e5-value">BOURGEY Benjamin</span></td>
+                  <td colspan="3" class="e5-info-cell"><span class="e5-label">N° candidat :</span> <span class="e5-value e5-empty">___________</span></td>
+                </tr>
+
+                <!-- L4 : Centre + Option -->
+                <tr class="e5-info-row">
+                  <td colspan="5" class="e5-info-cell"><span class="e5-label">Centre de formation :</span> <span class="e5-value">Ecoris (ex CIFEP)</span></td>
+                  <td class="e5-info-cell"><span class="e5-label">Option :</span></td>
+                  <td class="e5-info-cell e5-option-checked">✅ SISR</td>
+                  <td class="e5-info-cell e5-option">▢ SLAM</td>
+                </tr>
+
+                <!-- L5 : URL Portfolio -->
+                <tr class="e5-info-row">
+                  <td colspan="8" class="e5-info-cell"><span class="e5-label">Adresse URL du portfolio :</span> <span class="e5-value e5-empty">à renseigner</span></td>
+                </tr>
+
+                <!-- L6-7 : En-têtes compétences -->
+                <tr class="e5-comp-header-top">
+                  <td rowspan="2" class="e5-col-realisation">
+                    <div class="e5-col-top">Compétences mises en œuvre</div>
+                    <div class="e5-col-bottom">Réalisations professionnelles<br><small>(intitulé et liste des documents et productions associés)</small></div>
+                  </td>
+                  <td rowspan="2" class="e5-col-periode">Période<br><small>(sous la forme du JJ/MM/AA au JJ/MM/AA)</small></td>
+                  <td class="e5-comp-name c1-head">Gérer le patrimoine informatique</td>
+                  <td class="e5-comp-name c2-head">Répondre aux incidents et aux demandes d'assistance et d'évolution</td>
+                  <td class="e5-comp-name c3-head">Développer la présence en ligne de l'organisation</td>
+                  <td class="e5-comp-name c4-head">Travailler en mode projet</td>
+                  <td class="e5-comp-name c5-head">Mettre à disposition des utilisateurs un service informatique</td>
+                  <td class="e5-comp-name c6-head">Organiser son développement professionnel</td>
+                </tr>
+                <tr class="e5-comp-header-sub">
+                  <td class="e5-comp-sub c1-sub">▸Recenser et identifier les ressources numériques<br>▸Exploiter des référentiels, normes et standards<br>▸Mettre en place et vérifier les niveaux d'habilitation<br>▸Vérifier les conditions de la continuité d'un service<br>▸Gérer des sauvegardes<br>▸Vérifier le respect des règles d'utilisation</td>
+                  <td class="e5-comp-sub c2-sub">▸Collecter, suivre et orienter des demandes<br>▸Traiter des demandes concernant les services réseau et système, applicatifs<br>▸Traiter des demandes concernant les applications</td>
+                  <td class="e5-comp-sub c3-sub">▸Participer à la valorisation de l'image de l'organisation sur les médias numériques<br>▸Référencer les services en ligne et mesurer leur visibilité<br>▸Participer à l'évolution d'un site Web exploitant les données de l'organisation</td>
+                  <td class="e5-comp-sub c4-sub">▸Analyser les objectifs et les modalités d'organisation d'un projet<br>▸Planifier les activités<br>▸Évaluer les indicateurs de suivi et analyser les écarts</td>
+                  <td class="e5-comp-sub c5-sub">▸Réaliser les tests d'intégration et d'acceptation d'un service<br>▸Déployer un service<br>▸Accompagner les utilisateurs dans la mise en place d'un service</td>
+                  <td class="e5-comp-sub c6-sub">▸Mettre en place son environnement d'apprentissage personnel<br>▸Mettre en œuvre des outils et stratégies de veille informationnelle<br>▸Gérer son identité professionnelle<br>▸Développer son projet professionnel</td>
+                </tr>
+
+                <!-- SECTION formation -->
+                <tr class="e5-section-row"><td colspan="8">Réalisation en cours de formation</td></tr>
+
+                <!-- Réalisation 1 : WAPT — C1 C4 C5 C6 -->
+                <tr class="e5-data-row">
+                  <td class="e5-td-real">
+                    <strong>Déploiement d'un serveur WAPT</strong><br>
+                    <span style="font-size:0.6rem;color:#555;">Installation et configuration d'un serveur WAPT pour l'automatisation du déploiement de logiciels sur le parc informatique de Ligne Roset. Création de paquets personnalisés, gestion des dépendances et supervision via l'interface web.</span>
+                  </td>
+                  <td class="e5-td-date" style="font-size:0.62rem;color:#333;font-style:normal;">À renseigner</td>
+                  <td class="e5-td-check checked"></td>
+                  <td class="e5-td-check"></td>
+                  <td class="e5-td-check"></td>
+                  <td class="e5-td-check checked"></td>
+                  <td class="e5-td-check checked"></td>
+                  <td class="e5-td-check checked"></td>
+                </tr>
+
+                <!-- Réalisation 2 : Portfolio — C3 C6 -->
+                <tr class="e5-data-row">
+                  <td class="e5-td-real">
+                    <strong>Création d'un portfolio professionnel en ligne</strong><br>
+                    <span style="font-size:0.6rem;color:#555;">Conception et développement d'un portfolio web personnel (HTML / CSS / JavaScript) permettant de valoriser les compétences, réalisations et parcours professionnel. Mise en ligne et référencement de la présence numérique.</span>
+                  </td>
+                  <td class="e5-td-date" style="font-size:0.62rem;color:#333;font-style:normal;">2024 → 2026</td>
+                  <td class="e5-td-check"></td>
+                  <td class="e5-td-check"></td>
+                  <td class="e5-td-check checked"></td>
+                  <td class="e5-td-check"></td>
+                  <td class="e5-td-check"></td>
+                  <td class="e5-td-check checked"></td>
+                </tr>
+
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+
+                <!-- SECTION 1ère année -->
+                <tr class="e5-section-row e5-section-pro1"><td colspan="8">Réalisations en milieu professionnel en cours de première année</td></tr>
+
+                <!-- Réalisation 3 : Switch Aruba — C1 C4 C5 -->
+                <tr class="e5-data-row">
+                  <td class="e5-td-real">
+                    <strong>Configuration de switches Aruba — Ligne Roset</strong><br>
+                    <span style="font-size:0.6rem;color:#555;">Configuration et administration de switches managés Aruba en environnement professionnel. Mise en place de VLANs, paramétrage du Spanning Tree Protocol (STP) et sécurisation des ports d'accès.</span>
+                  </td>
+                  <td class="e5-td-date" style="font-size:0.62rem;color:#333;font-style:normal;">À renseigner</td>
+                  <td class="e5-td-check checked"></td>
+                  <td class="e5-td-check"></td>
+                  <td class="e5-td-check"></td>
+                  <td class="e5-td-check checked"></td>
+                  <td class="e5-td-check checked"></td>
+                  <td class="e5-td-check"></td>
+                </tr>
+
+                <!-- Réalisation 4 : iTop — C1 C2 C6 -->
+                <tr class="e5-data-row">
+                  <td class="e5-td-real">
+                    <strong>Gestion des tickets via iTop — Ligne Roset</strong><br>
+                    <span style="font-size:0.6rem;color:#555;">Création, suivi et résolution des demandes d'assistance et d'incidents informatiques via l'outil ITSM iTop. Prise en charge des utilisateurs, qualification des incidents et mise à jour de la base de données des éléments de configuration (CMDB).</span>
+                  </td>
+                  <td class="e5-td-date" style="font-size:0.62rem;color:#333;font-style:normal;">À renseigner</td>
+                  <td class="e5-td-check checked"></td>
+                  <td class="e5-td-check checked"></td>
+                  <td class="e5-td-check"></td>
+                  <td class="e5-td-check"></td>
+                  <td class="e5-td-check"></td>
+                  <td class="e5-td-check checked"></td>
+                </tr>
+
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+
+                <!-- SECTION 2ème année -->
+                <tr class="e5-section-row e5-section-pro2"><td colspan="8">Réalisations en milieu professionnel en cours de seconde année</td></tr>
+                <tr class="e5-data-row"><td class="e5-td-real"><div class="e5-real-placeholder">À compléter</div></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+                <tr class="e5-data-row"><td class="e5-td-real"></td><td class="e5-td-date"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td><td class="e5-td-check"></td></tr>
+
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>  <div class="sep"></div>
+
+  <!-- ===================== PROJETS ===================== -->
+  <section id="projects">
+    <div class="reveal">
+      <div class="section-label">Projets</div>
+      <h2>Mes réalisations</h2>
+    </div>
+    <div class="projects-grid">
+
+      <!-- Projet 1 — Serveur WAPT -->
+      <div class="project-card reveal">
+        <div class="project-header">
+          <div class="project-icon">📦</div>
+          <div class="project-links">
+            <a href="#" class="project-link" title="Voir">↗</a>
+          </div>
+        </div>
+        <div class="project-title">Déploiement serveur WAPT</div>
+        <div class="project-desc">
+          Installation et configuration d'un serveur WAPT pour automatiser le déploiement de logiciels sur l'ensemble du parc informatique. Création de paquets personnalisés, gestion des dépendances, mises à jour centralisées et supervision des déploiements via l'interface web d'administration.
+        </div>
+        <div class="project-tags">
+          <span class="tag">WAPT</span>
+          <span class="tag">Windows Server</span>
+          <span class="tag">Déploiement</span>
+          <span class="tag">Python</span>
+          <span class="tag">Administration</span>
+        </div>
+      </div>
+
+      <!-- Projet 2 — Configuration switches -->
+      <div class="project-card reveal">
+        <div class="project-header">
+          <div class="project-icon">🔌</div>
+          <div class="project-links">
+            <a href="#" class="project-link" title="Voir">↗</a>
+          </div>
+        </div>
+        <div class="project-title">Configuration de switches</div>
+        <div class="project-desc">
+          Configuration et administration de switches managés en environnement professionnel. Mise en place de VLANs, paramétrage du Spanning Tree Protocol (STP), agrégation de liens (LACP) et sécurisation des ports d'accès contre les attaques de niveau 2 du modèle OSI.
+        </div>
+        <div class="project-tags">
+          <span class="tag">Cisco</span>
+          <span class="tag">VLAN</span>
+          <span class="tag">STP</span>
+          <span class="tag">LACP</span>
+          <span class="tag">Réseaux</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="sep"></div>
+
+  <!-- ===================== VEILLE INFORMATIQUE ===================== -->
+  <section id="veille">
+    <div class="reveal">
+      <div class="section-label">Veille</div>
+      <h2>Veille informatique</h2>
+      <p class="veille-intro">Suivi régulier de l'actualité technologique dans le domaine des réseaux, de la cybersécurité et des systèmes.</p>
+
+      <!-- Filtres thématiques -->
+      <div class="veille-filters">
+        <button class="veille-filter active" data-filter="all">Tout</button>
+        <button class="veille-filter" data-filter="securite">🔒 Sécurité</button>
+        <button class="veille-filter" data-filter="reseau">🌐 Réseaux</button>
+        <button class="veille-filter" data-filter="systeme">🖥️ Systèmes</button>
+        <button class="veille-filter" data-filter="dev">💻 Développement</button>
+      </div>
+
+      <div class="veille-grid">
+
+        <!-- Article 1 — Opération Cactus phishing -->
+        <article class="veille-card reveal" data-cat="securite">
+          <div class="veille-card-top">
+            <span class="veille-cat veille-cat-securite">🔒 Sécurité</span>
+            <span class="veille-date">Mars 2026</span>
+          </div>
+          <h3 class="veille-title">Opération Cactus : 1,1 million de Français piégés par une simulation de phishing</h3>
+          <p class="veille-summary">
+            L'Éducation nationale a mené en mars 2026 une campagne de sensibilisation au phishing auprès de 9,2 millions de personnes (élèves, parents, enseignants). Résultat : 12 % ont cliqué sur le lien frauduleux, soit plus d'un million de personnes. Ce chiffre montre que même les adultes expérimentés restent vulnérables face à des messages personnalisés et contextualisés. En entreprise, la formation régulière des utilisateurs reste l'une des défenses les plus efficaces contre ces attaques.
+          </p>
+          <div class="veille-footer">
+            <span class="veille-source">Source : Cybermalveillance.gouv.fr / Éducation nationale</span>
+            <a href="https://www.economiematin.fr/operation-cactus-piege-cybersecurite-education" class="veille-link" target="_blank">Lire l'article →</a>
+          </div>
+        </article>
+
+        <!-- Article 2 — Ransomware 2025-2026 -->
+        <article class="veille-card reveal" data-cat="securite">
+          <div class="veille-card-top">
+            <span class="veille-cat veille-cat-securite">🔒 Sécurité</span>
+            <span class="veille-date">Janvier 2026</span>
+          </div>
+          <h3 class="veille-title">Ransomware : 7 655 victimes revendiquées entre mars 2025 et mars 2026</h3>
+          <p class="veille-summary">
+            Une analyse de 376 jours d'activité des groupes de ransomware révèle 7 655 victimes publiées sur des sites de fuite, soit une nouvelle organisation touchée toutes les 71 minutes. Le volume a augmenté de 40 % entre la première et la seconde moitié de la période. La France figure parmi les pays les plus ciblés. Les secteurs de la fabrication et de la technologie représentent 35 % des victimes. Pour un technicien réseau, cela souligne l'importance des sauvegardes hors-ligne, de la segmentation et de la mise à jour des systèmes.
+          </p>
+          <div class="veille-footer">
+            <span class="veille-source">Source : CipherCue / ransomware.live</span>
+            <a href="https://ciphercue.com/blog/7655-ransomware-claims-march-2025-to-march-2026" class="veille-link" target="_blank">Lire l'article →</a>
+          </div>
+        </article>
+
+        <!-- Article 3 — Wi-Fi 7 infrastructure 2026 -->
+        <article class="veille-card reveal" data-cat="reseau">
+          <div class="veille-card-top">
+            <span class="veille-cat veille-cat-reseau">🌐 Réseaux</span>
+            <span class="veille-date">Mars 2026</span>
+          </div>
+          <h3 class="veille-title">Wi-Fi 7 devient le standard des renouvellements d'infrastructure en entreprise</h3>
+          <p class="veille-summary">
+            En 2026, le Wi-Fi 7 (802.11be) s'impose comme le choix par défaut pour les mises à jour de points d'accès en entreprise, devant le Wi-Fi 6. La technologie Multi-Link Operation (MLO) et les canaux jusqu'à 320 MHz permettent d'atteindre des débits théoriques dépassant 9 Gbps. La norme WPA3 devient obligatoire sur les déploiements 6 GHz, rendant les infrastructures WPA2-seul obsolètes. En parallèle, les fabricants travaillent déjà sur le Wi-Fi 8, notamment sur la réduction des interférences.
+          </p>
+          <div class="veille-footer">
+            <span class="veille-source">Source : Wi-Fi Vitae / Le Monde Informatique (MWC 2026)</span>
+            <a href="https://www.lemondeinformatique.fr/actualites/lire-mwc-2026-huawei-muscle-ses-reseauxwifiet-ethernet-99574.html" class="veille-link" target="_blank">Lire l'article →</a>
+          </div>
+        </article>
+
+        <!-- Article 4 — NIS2 transposition France -->
+        <article class="veille-card reveal" data-cat="securite">
+          <div class="veille-card-top">
+            <span class="veille-cat veille-cat-securite">🔒 Sécurité</span>
+            <span class="veille-date">2026</span>
+          </div>
+          <h3 class="veille-title">Directive NIS2 : la transposition française en cours, 15 000 entreprises concernées</h3>
+          <p class="veille-summary">
+            La directive européenne NIS2 (Network and Information Security) oblige les États membres à renforcer la cybersécurité des infrastructures critiques. En France, la transposition est en cours avec une adoption attendue courant 2026. Entre 15 000 et 18 000 entreprises seront concernées, réparties en entités essentielles et importantes. Les obligations incluent la gestion des risques, la notification d'incidents à l'ANSSI sous 24h, et le contrôle de la chaîne d'approvisionnement. Les sanctions peuvent atteindre 10 millions d'euros.
+          </p>
+          <div class="veille-footer">
+            <span class="veille-source">Source : ANSSI / MonEspaceNIS2</span>
+            <a href="https://monespacenis2.cyber.gouv.fr/directive/" class="veille-link" target="_blank">Lire l'article →</a>
+          </div>
+        </article>
+
+        <!-- Article 5 — IA et cyberattaques -->
+        <article class="veille-card reveal" data-cat="securite">
+          <div class="veille-card-top">
+            <span class="veille-cat veille-cat-securite">🔒 Sécurité</span>
+            <span class="veille-date">Février 2026</span>
+          </div>
+          <h3 class="veille-title">L'IA générative, nouveau multiplicateur de puissance pour les cybercriminels</h3>
+          <p class="veille-summary">
+            Selon un rapport de l'ANSSI de février 2026, les outils d'IA générative sont désormais utilisés par les attaquants pour automatiser la rédaction de mails de phishing sans faute, cloner des voix dans des fraudes au président, et accélérer la recherche de vulnérabilités. Les défenses basées sur la détection d'erreurs orthographiques deviennent inefficaces. Face à cette évolution, les solutions d'analyse comportementale et l'authentification multi-facteurs (MFA) résistante au phishing (FIDO2) deviennent indispensables.
+          </p>
+          <div class="veille-footer">
+            <span class="veille-source">Source : ANSSI / ISI Sec</span>
+            <a href="https://isisec.net/technologie/cybersecurite-actualites/" class="veille-link" target="_blank">Lire l'article →</a>
+          </div>
+        </article>
+
+        <!-- Article 6 — Vulnérabilité DHCP ISC Kea -->
+        <article class="veille-card reveal" data-cat="systeme">
+          <div class="veille-card-top">
+            <span class="veille-cat veille-cat-systeme">🖥️ Systèmes</span>
+            <span class="veille-date">25 mars 2026</span>
+          </div>
+          <h3 class="veille-title">Vulnérabilité découverte dans ISC Kea : déni de service à distance possible</h3>
+          <p class="veille-summary">
+            Une faille a été identifiée dans ISC Kea, le serveur DHCP open source largement utilisé dans les infrastructures réseau. Elle permet à un attaquant distant de provoquer un déni de service, rendant le service DHCP indisponible et empêchant l'attribution d'adresses IP sur le réseau. Ce type de vulnérabilité est critique dans un environnement professionnel car il peut paralyser l'ensemble des équipements du réseau. La mise à jour vers la version corrigée est à appliquer en priorité.
+          </p>
+          <div class="veille-footer">
+            <span class="veille-source">Source : CERT-FR / Polaris Secure Technologies</span>
+            <a href="https://www.cert.ssi.gouv.fr/" class="veille-link" target="_blank">Lire l'article →</a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Sources habituelles -->
+      <div class="veille-sources-bloc reveal">
+        <div class="veille-sources-title">Mes sources de veille habituelles</div>
+        <div class="veille-sources-list">
+          <a href="https://www.cert.ssi.gouv.fr/" target="_blank" class="veille-source-tag">CERT-FR</a>
+          <a href="https://www.cnil.fr/" target="_blank" class="veille-source-tag">CNIL</a>
+          <a href="https://www.lemondeinformatique.fr/" target="_blank" class="veille-source-tag">Le Monde Informatique</a>
+          <a href="https://www.zdnet.fr/" target="_blank" class="veille-source-tag">ZDNet</a>
+          <a href="https://www.01net.com/" target="_blank" class="veille-source-tag">01net</a>
+          <a href="https://www.undernews.fr/" target="_blank" class="veille-source-tag">Undernews</a>
+          <a href="https://linuxfr.org/" target="_blank" class="veille-source-tag">LinuxFr</a>
+          <a href="https://www.reddit.com/r/netsec/" target="_blank" class="veille-source-tag">r/netsec</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="sep"></div>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact">
+    <div class="reveal">
+      <div class="section-label">Contact</div>
+      <h2>Contactez-moi</h2>
+
+      <div class="contact-layout">
+
+        <!-- Colonne gauche : infos -->
+        <div class="contact-info">
+          <p class="contact-tagline">Une question, une opportunité de stage ou un projet ? Remplissez le formulaire, je vous réponds rapidement.</p>
+
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <div class="contact-info-icon">📧</div>
+              <div>
+                <div class="contact-info-label">Email</div>
+                <a href="mailto:votre@email.com" class="contact-info-value">votre@email.com</a>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon">💼</div>
+              <div>
+                <div class="contact-info-label">LinkedIn</div>
+                <a href="https://linkedin.com/in/votreprofil" target="_blank" class="contact-info-value">linkedin.com/in/votreprofil</a>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon">📍</div>
+              <div>
+                <div class="contact-info-label">Localisation</div>
+                <span class="contact-info-value">France</span>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon">🎓</div>
+              <div>
+                <div class="contact-info-label">Formation</div>
+                <span class="contact-info-value">BTS SIO SISR — Ecoris</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Colonne droite : formulaire -->
+        <div class="contact-form-wrapper">
+          <div class="contact-form" id="contactForm">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="fname">Prénom <span class="form-required">*</span></label>
+                <input type="text" id="fname" class="form-input" placeholder="Jean" autocomplete="given-name"/>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="lname">Nom <span class="form-required">*</span></label>
+                <input type="text" id="lname" class="form-input" placeholder="Dupont" autocomplete="family-name"/>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="femail">Adresse email <span class="form-required">*</span></label>
+              <input type="email" id="femail" class="form-input" placeholder="jean.dupont@exemple.fr" autocomplete="email"/>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="fsujet">Sujet <span class="form-required">*</span></label>
+              <div class="form-select-wrapper">
+                <select id="fsujet" class="form-input form-select">
+                  <option value="" disabled selected>Choisir un sujet…</option>
+                  <option value="stage">Proposition de stage</option>
+                  <option value="alternance">Proposition d'alternance</option>
+                  <option value="projet">Collaboration sur un projet</option>
+                  <option value="question">Question technique</option>
+                  <option value="autre">Autre</option>
+                </select>
+                <span class="select-arrow">▾</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="fmessage">Message <span class="form-required">*</span></label>
+              <textarea id="fmessage" class="form-input form-textarea" placeholder="Décrivez votre demande en quelques lignes…" rows="5"></textarea>
+            </div>
+
+            <div class="form-group form-check-group">
+              <label class="form-checkbox-label">
+                <input type="checkbox" id="fconsent" class="form-checkbox"/>
+                <span class="form-checkmark"></span>
+                J'accepte que mes données soient utilisées pour traiter ma demande.
+              </label>
+            </div>
+
+            <button type="button" class="btn btn-primary form-submit" id="formSubmit">
+              Envoyer le message
+              <span class="submit-arrow">→</span>
+            </button>
+
+          </div>
+
+          <!-- Message de succès (caché par défaut) -->
+          <div class="form-success" id="formSuccess">
+            <div class="form-success-icon">✅</div>
+            <h3>Message envoyé !</h3>
+            <p>Merci pour votre message. Je vous répondrai dans les plus brefs délais.</p>
+            <button type="button" class="btn btn-ghost" id="formReset" style="margin-top:1.2rem; font-size:0.85rem;">Envoyer un autre message</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
